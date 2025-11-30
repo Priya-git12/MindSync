@@ -1,0 +1,9 @@
+streamlit>=1.20
+streamlit-lottie
+plotly
+pandas
+numpy
+transformers
+torch           # optional but required for local HF models
+sentence_transformers  # optional
+python-dotenv
